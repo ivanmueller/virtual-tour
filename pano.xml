@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node14" appversion="7.1.8" apprev="20986" hassounds="1">
+  <panorama id="node14">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="4096" levelingroll="0" height="4096" overlap="1" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="4096" height="4096"/>
+      <level predecode="0" preload="0" width="2048" height="2048"/>
+      <level predecode="0" preload="0" width="1024" height="1024"/>
+      <level predecode="0" preload="0" width="512" height="512"/>
+      <level predecode="1" preload="1" width="256" height="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="4.79843" projection="4" fov="85.3453" pan="-93.1135"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node14" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Banff Town" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+      <hotspot description="" tilt="0.42" title="1890s Photo" id="Point01" pan="-95.38" url="images/500568626_10172134372155112_3348911607339902768_n.jpg" target="" skinid="ht_image"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="0" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="0" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/Banff-Town.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0">
+      <clip nodeid="" animtype="0" nextclipnodeid="node14" transitiontype="0" animtitle="Animation01" cliptitle="Clip01" nextcliptitle="Clip01" nextclipstartview="-93.1135/4.79843/85.3453/4" length="100">
+        <keyframe type="0" transitiontime="0" additionaltrackid="" time="0" value="-93.1135" valuestring="" property="0"/>
+        <keyframe type="0" transitiontime="0" additionaltrackid="" time="0" value="4.79843" valuestring="" property="1"/>
+        <keyframe type="0" transitiontime="0" additionaltrackid="" time="0" value="85.3453" valuestring="" property="2"/>
+        <keyframe type="0" transitiontime="0" additionaltrackid="" time="0" value="4" valuestring="" property="3"/>
+        <keyframe bezierouttime="23" transitiontime="0" bezieroutvalue="-93.1135" time="20" value="-93.1135" valuestring="" property="0" bezierinvalue="-93.1135" type="2" additionaltrackid="" bezierintime="14"/>
+        <keyframe bezierouttime="23" transitiontime="0" bezieroutvalue="4.79843" time="20" value="4.79843" valuestring="" property="1" bezierinvalue="4.79843" type="2" additionaltrackid="" bezierintime="14"/>
+        <keyframe bezierouttime="23" transitiontime="0" bezieroutvalue="85.3453" time="20" value="85.3453" valuestring="" property="2" bezierinvalue="85.3453" type="2" additionaltrackid="" bezierintime="14"/>
+        <keyframe bezierouttime="10030" transitiontime="0" bezieroutvalue="-64.9765" time="30" value="-64.9765" valuestring="" property="0" bezierinvalue="-64.9765" type="2" additionaltrackid="" bezierintime="27"/>
+        <keyframe bezierouttime="10030" transitiontime="0" bezieroutvalue="11.0534" time="30" value="11.0534" valuestring="" property="1" bezierinvalue="11.0534" type="2" additionaltrackid="" bezierintime="27"/>
+        <keyframe bezierouttime="10030" transitiontime="0" bezieroutvalue="23.7985" time="30" value="23.7985" valuestring="" property="2" bezierinvalue="23.7985" type="2" additionaltrackid="" bezierintime="27"/>
+      </clip>
+    </animation>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="3" width="4096" levelingroll="0" height="4096" overlap="1" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="4096" height="4096"/>
+      <level predecode="0" preload="0" width="2048" height="2048"/>
+      <level predecode="0" preload="0" width="1024" height="1024"/>
+      <level predecode="0" preload="0" width="512" height="512"/>
+      <level predecode="1" preload="1" width="256" height="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="1.57053" projection="4" fov="66.2128" pan="115.469"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node3" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Streetview" info="" description="" source="" title="Suprise Corner" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/Suprise-corner.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="4096" levelingroll="0" height="4096" overlap="1" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="4096" height="4096"/>
+      <level predecode="0" preload="0" width="2048" height="2048"/>
+      <level predecode="0" preload="0" width="1024" height="1024"/>
+      <level predecode="0" preload="0" width="512" height="512"/>
+      <level predecode="1" preload="1" width="256" height="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="6.25957" projection="4" fov="80.8979" pan="-92.0237"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node9" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Bow River" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/Bow-river.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="-6" width="3328" levelingroll="0" height="3328" overlap="1" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="3328" height="3328"/>
+      <level predecode="0" preload="0" width="1664" height="1664"/>
+      <level predecode="0" preload="0" width="832" height="832"/>
+      <level predecode="1" preload="1" width="416" height="416"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="-9.76941" projection="4" fov="94.4206" pan="140.041"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node8" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Bow Falls" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/Bow-falls.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="4" width="4096" levelingroll="0" height="4096" overlap="1" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="4096" height="4096"/>
+      <level predecode="0" preload="0" width="2048" height="2048"/>
+      <level predecode="0" preload="0" width="1024" height="1024"/>
+      <level predecode="0" preload="0" width="512" height="512"/>
+      <level predecode="1" preload="1" width="256" height="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="1.30357" projection="4" fov="94.4206" pan="-121.496"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node5" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Two Jack Lake" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/Two-jack.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="4096" levelingroll="0" height="4096" overlap="1" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="4096" height="4096"/>
+      <level predecode="0" preload="0" width="2048" height="2048"/>
+      <level predecode="0" preload="0" width="1024" height="1024"/>
+      <level predecode="0" preload="0" width="512" height="512"/>
+      <level predecode="1" preload="1" width="256" height="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="14.5442" projection="4" fov="123.023" pan="-90.8082"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node6" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Lake Minnewanka" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/minnewanka.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="4096" levelingroll="0" height="4096" overlap="1" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="4096" height="4096"/>
+      <level predecode="0" preload="0" width="2048" height="2048"/>
+      <level predecode="0" preload="0" width="1024" height="1024"/>
+      <level predecode="0" preload="0" width="512" height="512"/>
+      <level predecode="1" preload="1" width="256" height="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="17.833" projection="4" fov="113.727" pan="-78.6611"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node7" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Vermillion Lakes" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/vermillion-lakes.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="4096" levelingroll="0" height="4096" overlap="1" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="4096" height="4096"/>
+      <level predecode="0" preload="0" width="2048" height="2048"/>
+      <level predecode="0" preload="0" width="1024" height="1024"/>
+      <level predecode="0" preload="0" width="512" height="512"/>
+      <level predecode="1" preload="1" width="256" height="256"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="1.5179" projection="4" fov="83.0486" pan="-144.361"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node10" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Lake Louise Village" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/louise-village.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node15">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="-8" width="3328" levelingroll="0" height="3328" overlap="1" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="3328" height="3328"/>
+      <level predecode="0" preload="0" width="1664" height="1664"/>
+      <level predecode="0" preload="0" width="832" height="832"/>
+      <level predecode="1" preload="1" width="416" height="416"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="6.81278" projection="4" fov="100" pan="76.9419"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node15" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Lake Louise" comment="" latitude="" copyright=""/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/lake-louise.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node12">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="960" levelingroll="0" height="960" overlap="1" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" preload="0" width="960" height="960"/>
+      <level predecode="1" preload="1" width="480" height="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start tilt="10.4292" projection="4" fov="123.572" pan="90.4981"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" fovfisheye="360" pan="360" scaletofit="1"/>
+    </view>
+    <userdata nodeid="node12" datetime="" heading="0" customnodeid="" author="" longitude="" tags="Pano2VR7" info="" description="" source="" title="Moraine Lake" comment="" latitude="" copyright="GEORGE MIHUTIU"/>
+    <hotspots smoothmovement="0" wordwrap="1" width="180" height="20">
+      <label enabled="1" textalpha="1" width="180" borderradius="1" height="20" textcolor="0x000000" bordercolor="0x000000" backgroundalpha="1" borderalpha="1" wordwrap="1" background="1" backgroundcolor="0xffffff" border="1"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" ambientlevel="0.000" field="90.000" pan="-1.000" level="1.000" mode="0" startmutedmobile="0" loop="1" tilt="-1.000" pansize="10.000" id="_background" tiltsize="10.000">
+        <source url="media/moraine-lake.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition enabled="1" zoomin="0" blendcolor="0x000000" delay="none" zoomfov="40" zoomspeed="2" zoomout="0" type="crossdissolve" softedge="0" blendtime="1" zoomafterinfov="140" zoomoutpause="1" zoomafteroutfov="40"/>
+    <soundstransition enabled="1" transitiontime="2" crossfade="1"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedkeyboard="0" hideabout="0" rubberband="0" zoomcentercursor="1" lockedmouse="0" contextprojections="0" invertwheel="0" dblclickfullscreen="0" sensitivity="8" simulatemass="1" lockedwheel="0" invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextvr="1" contextfullscreen="1"/>
+  </panorama>
+  <masternode>
+    <userdata description="" title="Banff Tour" author="" comment="" tags="" copyright=""/>
+    <animationsequences>
+      <sequence title="Animation01">
+        <sequenceelement nodeid="node14" index="0" cliptitle="Clip01" startview="-93.1135/4.79843/85.3453/4"/>
+      </sequence>
+    </animationsequences>
+  </masternode>
+</tour>
